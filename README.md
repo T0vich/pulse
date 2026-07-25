@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:2DD4BF,30:22D3EE,65:8B5CF6,100:EC4899&text=PULSE&fontColor=ffffff&fontSize=70&fontAlignY=38&desc=Zero-token%20monitor%20for%20Claude%20Code%20usage%20%26%20limits&descAlignY=60&descSize=17&animation=fadeIn" alt="header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:2DD4BF,30:22D3EE,65:8B5CF6,100:EC4899&text=PULSE&fontColor=ffffff&fontSize=70&fontAlignY=38&desc=Zero-token%20monitor%20for%20Claude%20Code%20usage%20and%20limits&descAlignY=60&descSize=17&animation=fadeIn" alt="header"/>
 
 <img src="https://skillicons.dev/icons?i=nextjs,ts,react,tailwind,python,docker&theme=dark" alt="stack"/>
 
